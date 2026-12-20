@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Akhilesh 👋
 
-<!--
-**akhilesh-g18/akhilesh-g18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | CSE Student
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about software development, problem-solving, and exploring Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **Java, Data Structures & Algorithms**
+- 💻 Practicing programming through **LeetCode**
+- 🚀 Exploring **Full Stack Development and AI**
+- 🎯 Focused on building practical projects and improving problem-solving skills
+- 🤝 Interested in collaborating on meaningful projects
+
+### Technical Skills
+
+**Languages:** C, Java, Python
+
+**Currently Exploring:** Java Collections, Generics, Full Stack Development, AI
+
+### Connect With Me
+
+- GitHub: [akhilesh-g18](https://github.com/akhilesh-g18)
