@@ -16,7 +16,13 @@ I'm a CSE student interested in building useful software, strengthening problem-
 - **Current focus:** Java, DSA, Generics, Collections
 - **Exploring:** Full Stack Development, AI integration
 
-### GitHub
+### Featured Repositories
+
+- [Java Programs](https://github.com/akhilesh-g18/JAVA-PROGRAMS) — Core Java concepts and programming practice
+- [Java Generics & Collections Practice](https://github.com/akhilesh-g18/Java-Generics-and-Collections-Practice) — Practice with Java generics and collections
+- [LeetCode Practice](https://github.com/akhilesh-g18/leetprobs) — Data structures and algorithm problem-solving
+
+### GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akhilesh-g18&show_icons=true&theme=tokyonight&hide_border=true)
 
